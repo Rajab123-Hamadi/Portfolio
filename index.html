@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html>
+    
+    <!-- Head -->
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width" />
+        <title>Rajab Hamadi | Portfolio</title>
+        <link rel="shortcut icon" type="img/jpg" href="images/coding_icon.png">
+        <link rel="stylesheet" type="text/css" href="stylesheet/sample_portfolio.css">
+    </head>
+
+    <!-- Body -->
+    <body class="Background">   
+
+        <!-- Navbar -->
+        <div class="Navbar">
+            <a class="active" href="#Home">Home</a>
+            <a href="#Slideshow">Slideshow</a>
+            <a href="#About">About</a>
+            <a href="#GitHub">GitHub</a>
+            <a onclick="openForm()" ondblclick="closeForm()" class="contact">Contact</a>
+        </div>
+
+        <!-- Background video -->
+        <div id="Home">
+            <video autoplay muted loop id="Typing_Video">
+                <source src="images/video/Typing.mp4" type="video/mp4">
+                Your browser does not support HTML5 video.
+            </video>
+        </div>
+
+        <!-- Video text -->
+        <div class="Video_Text">
+            <h1 class="white-text">Rajab Hamadi's Portfolio</h1>
+            <strong>
+                <p class="center">
+                    <q>The computer programmer is a creator of universes for which he alone is the lawgiver.
+                        <br>No playwright, no stage director, no emperor, however powerful, has ever exercised such absolute authority to arrange a stage or
+                        <br>field of battle and to command such unswervingly dutiful actors or troops.
+                    </q>
+                    <br> -Joseph Weizenbaum<br>
+                    <br>
+                    My name is Rajab Hamadi. Welcome to my portfolio website. Here, you can learn about my background, education, skills, and projects.
+                    <br>
+                    <br>Thank you for stopping by and enjoy!
+                </p>
+            </strong>
+        </div>
+
+        <!-- Slideshow section -->
+        <div id="Slideshow">
+            <div id="Slideshow_Background"> 
+                <div id="Slideshow_Container">
+
+                    <!-- Slide 1 of 6 -->
+                    <div class="mySlides fade">
+                        <img class="Slideshow_Images" src="images/about-me.jpg" alt="Programming workspace">
+                        <div class="text">Welcome to my portfolio!</div>
+                    </div>
+
+                    <!-- Slide 2 of 6 -->
+                    <div class="mySlides fade">
+                        <img class="Slideshow_Images" src="images/HTML_CSS_and_JavaScript.jpeg" alt="HTML, CSS, and JavaScript logos"> 
+                        <div class="text">I have experience with HTML, CSS, and JavaScript.</div>
+                    </div>
+
+                    <!-- Slide 3 of 6 -->
+                    <div class="mySlides fade">
+                        <img class="Slideshow_Images" src="images/Python.png" alt="Python logo">
+                        <div class="text">I am developing my programming skills with Python.</div>
+                    </div>
+
+                    <!-- Slide 4 of 6 -->
+                    <div class="mySlides fade">
+                        <img class="Slideshow_Images" src="images/C_Sharp_and_Dot_NET.png" alt="C# logo">
+                        <div class="text">I am also learning C# and .NET.</div>
+                    </div>
+
+                    <!-- Slide 5 of 6 -->
+                    <div class="mySlides fade">
+                        <img class="Slideshow_Images" src="images/SQL_and_Database.jpg" alt="SQL and database">
+                        <div class="text">I have studied databases and SQL.</div>
+                    </div>
+
+                    <!-- Slide 6 of 6 -->
+                    <div class="mySlides fade">
+                        <img class="Slideshow_Images" src="images/contact-picture.png" alt="Contact me">
+                        <div class="text">
+                            <a class="white-text contact" onclick="openForm()">Contact me!</a>
+                        </div>
+                    </div>
+
+                    <!-- Previous and next buttons -->
+                    <a class="Previous" onclick="plusSlides(-1)">&#10094;</a>
+                    <a class="Next" onclick="plusSlides(1)">&#10095;</a>
+                </div>
+
+                <br>
+
+                <!-- Slideshow dots -->
+                <div style="text-align: center">
+                    <span class="dot" onclick="currentSlide(1)"></span>
+                    <span class="dot" onclick="currentSlide(2)"></span>
+                    <span class="dot" onclick="currentSlide(3)"></span> 
+                    <span class="dot" onclick="currentSlide(4)"></span> 
+                    <span class="dot" onclick="currentSlide(5)"></span> 
+                    <span class="dot" onclick="currentSlide(6)"></span> 
+                </div>
+            </div>
+        </div>
+
+        <!-- About section -->
+        <div class="Row" id="About">
+            <div class="Column_2">
+                <img src="images/about-me.jpg" alt="Laptop displaying programming code">
+            </div>
+
+            <div class="Column_1">
+                <h1>About Me</h1>
+                <p>
+                    My name is Rajab Hamadi. I am a student interested in technology, networking, and software development.
+                    <br><br>
+                    I have been learning web development and programming, including HTML, CSS, JavaScript, Python, and C#.
+                    <br><br>
+                    I enjoy learning new technical skills, solving problems, and building projects that help me gain practical experience.
+                    <br><br>
+                    Feel free to explore my projects or <a onclick="openForm()" class="contact">contact me</a>.
+                </p>
+            </div>
+        </div>
+
+        <!-- GitHub section -->
+        <div class="Row" id="GitHub">
+            <div class="Column_1">
+                <h1>GitHub</h1>
+                <p>
+                    You can explore my coding projects and practice work on GitHub:
+                    <br><br>
+                    <p class="center">
+                        <a href="https://github.com/Rajab123-Hamadi" target="_blank">Visit My GitHub Profile</a>
+                    </p>
+                </p>
+            </div>
+
+            <div class="Column_2">
+                <a href="https://github.com/Rajab123-Hamadi" target="_blank">
+                    <img src="images/GitHub.png" alt="GitHub logo">
+                </a>
+            </div>
+        </div>
+
+        <!-- Contact form -->
+        <div id="Contact">
+            <button onclick="openForm()" class="Pop_Up_Button">CONTACT</button>
+
+            <div class="form-popup" id="myForm">
+                <form action="https://formspree.io/info@learncodinganywhere.com" method="POST" class="form-container">
+                    <h1>Contact</h1>
+
+                    <label for="name"><b>Name</b></label>
+                    <input type="text" id="name" placeholder="Type your name here" name="name" required>
+
+                    <label for="phone"><b>Phone</b></label>
+                    <input type="text" id="phone" placeholder="Type your phone number here" name="phone">
+
+                    <label for="email"><b>Email</b></label>
+                    <input type="email" id="email" placeholder="Type your email address here" name="email" required>
+
+                    <label for="message"><b>Message</b></label>
+                    <input type="text" id="message" placeholder="Type your message here" name="message">
+
+                    <button type="submit" class="btn">SUBMIT</button>
+                    <button type="button" class="btn cancel" onclick="closeForm()">CLOSE</button>
+                </form>
+            </div>
+        </div>
+        
+        <!-- Footer section -->
+        <footer>
+            <p class="center">
+                &copy; 2026 Rajab Hamadi. All rights reserved.
+            </p>
+        </footer>
+
+        <script src="js/sample_portfolio.js"></script>
+    </body>
+</html>
